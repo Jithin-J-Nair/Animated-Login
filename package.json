@@ -1,7 +1,7 @@
 {
-  "name": "vite-react-ts-fullstack",
+  "name": "animated-login",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -34,5 +34,27 @@
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.48.0",
     "vite": "^7.3.1"
-  }
+  },
+  "description": "Animated login form with four SVG characters that watch your cursor, lean in while you type, and react when the password is revealed. React + TypeScript + Vite + Supabase, deployed on Vercel.",
+  "homepage": "https://animated-login-jithin-j-nair.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jithin-J-Nair/Animated-Login.git"
+  },
+  "author": "Jithin J Nair",
+  "license": "MIT",
+  "keywords": [
+    "animated-login",
+    "react",
+    "typescript",
+    "vite",
+    "svg-animation",
+    "framer-motion",
+    "tailwindcss",
+    "supabase",
+    "login-form",
+    "ui-animation",
+    "character-animation",
+    "vercel"
+  ]
 }

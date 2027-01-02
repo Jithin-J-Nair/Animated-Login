@@ -116,7 +116,7 @@ One click with the button above, or connect this repo in the [Vercel dashboard](
 
 ## Author
 
-**Jithin J Nair** — Senior Full Stack Developer, based in Japan.
+**Jithin** — based in Japan.
 
 [Portfolio](https://jithinjnair.com) · [GitHub](https://github.com/Jithin-J-Nair) · [LinkedIn](https://www.linkedin.com/in/jithin-j-nair/)
 
